@@ -9,7 +9,7 @@ import org.springframework.ui.Model;
 public class CatalogController {
     private CatalogService catalog = new InMemoryCatalogService();
 
-    @GetMapping(value = { "/", "/index" })
+    @GetMapping("/")
     public ModelAndView home(Model model) {
         model.addAttribute("items", catalog.getItems());
         return new ModelAndView("catalog");
