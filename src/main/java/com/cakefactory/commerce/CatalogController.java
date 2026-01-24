@@ -7,7 +7,11 @@ import org.springframework.ui.Model;
 
 @Controller
 public class CatalogController {
-    private CatalogService catalog = new InMemoryCatalogService();
+    private final CatalogService catalog;
+
+    CatalogController(CatalogService catalogService) {
+        this.catalog = catalogService;
+    }
 
     @GetMapping("/")
     public ModelAndView home(Model model) {
