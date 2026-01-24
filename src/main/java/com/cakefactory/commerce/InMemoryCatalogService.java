@@ -2,6 +2,9 @@ package com.cakefactory.commerce;
 import java.math.BigDecimal;
 import java.util.Arrays;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class InMemoryCatalogService implements CatalogService {
     private Item[] items;
     
