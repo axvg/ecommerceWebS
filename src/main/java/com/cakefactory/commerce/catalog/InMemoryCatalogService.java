@@ -1,10 +1,10 @@
-package com.cakefactory.commerce;
+package com.cakefactory.commerce.catalog;
 import java.math.BigDecimal;
 import java.util.Arrays;
 
 import org.springframework.stereotype.Component;
 
-@Component
+// @Component
 public class InMemoryCatalogService implements CatalogService {
     private Item[] items;
     

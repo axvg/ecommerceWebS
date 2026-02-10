@@ -1,4 +1,4 @@
-package com.cakefactory.commerce;
+package com.cakefactory.commerce.catalog;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
