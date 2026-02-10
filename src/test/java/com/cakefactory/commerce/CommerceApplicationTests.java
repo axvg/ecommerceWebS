@@ -7,6 +7,11 @@ import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
 import org.springframework.boot.test.mock.mockito.MockBean;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.htmlunit.MockMvcWebClientBuilder;
+
+import com.cakefactory.commerce.catalog.CatalogController;
+import com.cakefactory.commerce.catalog.CatalogService;
+import com.cakefactory.commerce.catalog.Item;
+
 import org.htmlunit.WebClient;
 import org.htmlunit.html.HtmlListItem;
 import org.htmlunit.html.HtmlPage;
